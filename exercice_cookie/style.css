@@ -1,0 +1,46 @@
+:root {
+  --color-bg-light: #f7f7f7;
+  --color-text-light: #333;
+  --color-bg-dark: #333;
+  --color-text-dark: #f1f1f1;
+  --color-header-footer-light: #ddd;
+  --color-header-footer-dark: #444;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--color-bg-light);
+  color: var(--color-text-light);
+}
+
+header,
+footer {
+  background-color: var(--color-header-footer-light);
+  padding: 1rem;
+  text-align: center;
+}
+
+main {
+  min-height: 60vh;
+  padding: 1rem;
+}
+
+/* Thème sombre : appliqué via la classe .dark-theme sur <body> */
+body.dark-theme {
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-dark);
+}
+
+body.dark-theme header,
+body.dark-theme footer {
+  background-color: var(--color-header-footer-dark);
+}
+
+/* Style du bouton pour le thème (simple exemple) */
+#theme-toggle-btn {
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  border: none;
+  margin-top: 0.5rem;
+}
